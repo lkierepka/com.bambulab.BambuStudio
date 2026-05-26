@@ -11,9 +11,11 @@ finish-args:
   - --device=all
   - --filesystem=home
   - --filesystem=xdg-run/gvfs
+  - --filesystem=xdg-run/gvfsd
   - --filesystem=/run/media
   - --filesystem=/media
   - --system-talk-name=org.freedesktop.UDisks2
+  - --talk-name=org.gtk.vfs.*
   # Work-around https://github.com/bambulab/BambuStudio/issues/6013
   - --env=SSL_CERT_FILE=/etc/ssl/certs/ca-certificates.crt
 
